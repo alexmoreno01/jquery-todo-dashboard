@@ -1,0 +1,1 @@
+$(document).ready(function(){$('#actionBtn').click(function(){$(this).text('Clicked!');});});
